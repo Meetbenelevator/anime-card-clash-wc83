@@ -1,4 +1,4 @@
-#  
+#  Experience anime card clash like never before with anime card clash Script rare, the #1 Script. Includes auto-sell and no cooldown for unbeatable
 
 
 
